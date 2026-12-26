@@ -1,0 +1,17 @@
+# Target Maven build directory
+target/
+*.class
+
+# IDE & Editor files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+*.swp
+
+# OS generated files
+Thumbs.db
+.DS_Store
+*.db
